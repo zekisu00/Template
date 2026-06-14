@@ -1,0 +1,43 @@
+//reset
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+//flex排版
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+//Grid排版
+.container{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr)
+    gap:20px;
+}
+
+//水平置中
+.container{
+width:80;
+matgin:0 auto;
+}
+
+//按鈕樣式
+button{
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+}
+
+//RWD
+@media(max-width: 768px){
+    .container{
+        flex-direction: column;
+    }
+}
