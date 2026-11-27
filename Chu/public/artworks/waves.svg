@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+  <defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#345e71"/><stop offset="1" stop-color="#172d46"/></linearGradient><pattern id="paper" width="65" height="65" patternUnits="userSpaceOnUse"><circle cx="9" cy="20" r="1" fill="#f2ebdd" opacity=".3"/><circle cx="42" cy="51" r="1" fill="#f2ebdd" opacity=".22"/></pattern></defs>
+  <path fill="#e9c99d" d="M0 0h900v1100H0z"/><circle cx="683" cy="244" r="113" fill="#b84335"/>
+  <path fill="#172d46" d="M0 462q96 8 163-98 54-89 84-52-37-4-48 59 43-63 95-42-61 19-81 85 60-55 104-31-40 5-94 80-74 103-223 73z"/>
+  <path fill="url(#water)" stroke="#f2ebdd" stroke-width="16" d="M0 681q139-172 292-66 89 62 148 194 51-83 111-100 117-35 180 58 47-64 169-79v412H0z"/>
+  <path fill="none" stroke="#f2ebdd" stroke-width="14" stroke-linecap="round" d="M28 823q121-133 236-37m-234 73q99-104 183-34m320 52q85-103 170-54m-89 91q85-91 168-27"/>
+  <path fill="#b84335" d="M548 580q78-55 151 0-73-20-151 0zM296 1000q110-64 225 0-115-25-225 0z"/>
+  <path fill="url(#paper)" d="M0 0h900v1100H0z"/>
+</svg>
